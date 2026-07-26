@@ -5,7 +5,7 @@
 
 <p align="center">
   
-  <a href="https://instagram.com/harshhhh.44" target="_blank">
+  <a href="https://instagram.com/haxrshz" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" />
   </a>
   
@@ -13,7 +13,7 @@
     <img src="https://skillicons.dev/icons?i=discord" />
   </a>
   
-  <a href="https://twitter.com/harshpreetsxngh" target="_blank">
+  <a href="https://twitter.com/haxrshz" target="_blank">
     <img src="https://skillicons.dev/icons?i=twitter" />
   </a>
   
