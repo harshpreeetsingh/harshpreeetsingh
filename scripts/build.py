@@ -55,11 +55,12 @@ rect(.5,.5,959,1291,bg,9)
 add('<rect x=".5" y=".5" width="959" height="1291" rx="9" fill="none" stroke="#303a43"/>')
 add('<circle cx="155" cy="144" r="142" fill="url(#glow)"/>')
 grid=(A/'portrait.txt').read_text().splitlines()
+tones=['', '#032510','#033a16','#095021','#196c2e','#218638','#2ea043','#41b957','#56d364','#89e68f']
 for band in range(15):
  reveal(220+band*46)
- for i in range(1,5):
-  path=''.join(f'M{43+x*3} {34+y*3}h2.7v2.7h-2.7z' for y,row in enumerate(grid) for x,c in enumerate(row) if int(c)==i and (x*17+y*7)%15==band)
-  add(f'<path fill="{colors[i]}" d="{path}"/>')
+ for i in range(1,len(tones)):
+  path=''.join(f'M{34+x*2} {20+y*2}h1.88v1.88h-1.88z' for y,row in enumerate(grid) for x,c in enumerate(row) if int(c)==i and (x*17+y*7)%15==band)
+  if path:add(f'<path fill="{tones[i]}" d="{path}"/>')
  close()
 txt(300,57,'@harshpreeetsingh  /  INDIA',17,gray)
 font={'H':[17,17,17,31,17,17,17],'A':[14,17,17,31,17,17,17],'R':[30,17,17,30,20,18,17],'S':[15,16,16,14,1,1,30],'P':[30,17,17,30,16,16,16],'E':[31,16,16,30,16,16,31],'T':[31,4,4,4,4,4,4]}
