@@ -1,42 +1,35 @@
-![banner](https://user-images.githubusercontent.com/74038190/215768208-3bf3dda8-eeea-40ee-a58b-f5ac529685bf.gif)
-
-
-### <p align="center">Socials</p>
-
-<p align="center">
-  
-  <a href="https://instagram.com/haxrshz" target="_blank">
-    <img src="https://skillicons.dev/icons?i=instagram" />
-  </a>
-  
-  <a href="https://discord.com/users/harshhhh.44" target="_blank">
-    <img src="https://skillicons.dev/icons?i=discord" />
-  </a>
-  
-  <a href="https://twitter.com/haxrshz" target="_blank">
-    <img src="https://skillicons.dev/icons?i=twitter" />
-  </a>
-  
-  <a href="https://linkedin.com/in/harshpreeetsingh" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-  
-  <a href="mailto:harshs7879@gmail.com" target="_blank">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
-  
-</p>
-
-
-### <p align="center">Tech Stack</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile.png">
+  <img src="./assets/profile.svg" width="100%" alt="Harshpreet Singh. Applied AI and backend engineering. 61 contributions across 9 active days in 2026.">
+</picture>
 
 <p align="center">
-  <a href="https://harshpreeetsingh.netlify.app">
-    <img src="https://skillicons.dev/icons?i=c,cpp,css,html,py,aws,azure" />
-  </a>
+  <a href="https://harshpreeetsingh.github.io/Fieldwork/portfolio.html"><img src="./assets/portfolio.svg" alt="Portfolio" width="17%"></a>
+  <a href="https://www.linkedin.com/in/harshpreeetsingh"><img src="./assets/linkedin.svg" alt="LinkedIn" width="17%"></a>
+  <a href="https://replaygate-ai.kindly-snowboard.workers.dev/"><img src="./assets/replaygate.svg" alt="ReplayGate" width="17%"></a>
+  <a href="https://metricdesk-ai.kindly-snowboard.workers.dev/"><img src="./assets/metricdesk.svg" alt="MetricDesk" width="17%"></a>
+  <a href="https://prtc-alerts.kindly-snowboard.workers.dev/"><img src="./assets/prtc-alert.svg" alt="PRTC Alert" width="17%"></a>
 </p>
-<p align="center">
-  <a href="https://harshpreeetsingh.netlify.app">
-    <img src="https://skillicons.dev/icons?i=figma,flutter,ps,pr,xd,github,mysql" />
-  </a>
-</p>
+
+<details>
+<summary>Projects, stack and GitHub stats in plain text</summary>
+
+Harshpreet Singh. Applied AI and backend engineering. 61 contributions across 9 active days in 2026.
+
+- **ReplayGate** — Compare prompt changes · Regression checks
+- **MetricDesk** — Query CSVs in plain English · Semantic matching
+- **PRTC Alert** — Punjab bus disruption alerts · Web Push
+- **Fieldwork** — Six debugging interviews · Web Workers
+- **KapSync** — Cadet schedules and duties · Python + MySQL
+
+Stack includes Python, JavaScript, TypeScript, HTML5, CSS, React, Android, Git, FastAPI, Streamlit, SQLite, MySQL, Docker, Cloudflare, Actions, Ollama.
+
+From January 1 through December 23, 2026, GitHub recorded 52 commits, 0 pull requests, 0 issues and 9 repositories created.
+
+Language share by code bytes across 11 public, non-fork repositories. JavaScript 35.8%, Python 23.6%, Java 13.2%, HTML 10.7%, C# 5.1%, TypeScript 4.9%, CSS 3.6%, Shell 2.1%, Dockerfile 0.6%, PowerShell 0.2%, Rust 0.1%, Batchfile 0.0%.
+
+The last 10 weeks account for 60 contributions. Weekly totals from oldest to newest are 0, 0, 0, 0, 0, 0, 0, 0, 13, 47.
+
+[Card inspiration](https://kbtech.ca/guide) · [Stack icons](https://simpleicons.org/)
+
+</details>

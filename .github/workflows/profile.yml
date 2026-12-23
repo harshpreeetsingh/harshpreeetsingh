@@ -1,0 +1,54 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-card
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Collect and validate GitHub stats
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: python3 scripts/fetch.py
+      - name: Draw profile
+        id: draw
+        run: |
+          python3 scripts/build.py
+          if git diff --quiet -- assets README.md && [ "${{ github.event_name }}" != workflow_dispatch ]; then
+            echo "Profile unchanged"
+          else
+            echo "render=true" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Prepare browser renderer
+        if: steps.draw.outputs.render == 'true'
+        run: npm install --prefix "$RUNNER_TEMP/profile" --ignore-scripts --no-audit --no-fund playwright-core@1.66.1
+      - name: Check layout, motion and still image
+        if: steps.draw.outputs.render == 'true'
+        run: NODE_PATH="$RUNNER_TEMP/profile/node_modules" node scripts/render.cjs
+      - name: Verify Markdown and numbers
+        if: steps.draw.outputs.render == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/check.py
+      - name: Publish changed files
+        if: steps.draw.outputs.render == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add README.md assets
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh GitHub profile stats'
+          gh auth setup-git
+          git push origin HEAD:main
