@@ -1482,10 +1482,10 @@
 <rect x="677" y="1126" width="15" height="15" rx="2" fill="#182129"/>
 <rect x="677" y="1144" width="15" height="15" rx="2" fill="#196c2e"/>
 <rect x="677" y="1162" width="15" height="15" rx="2" fill="#56d364"/>
-<rect x="677" y="1180" width="15" height="15" rx="2" fill="#182129"/>
+<rect x="677" y="1180" width="15" height="15" rx="2" fill="#033a16"/>
 <rect x="677" y="1198" width="15" height="15" rx="2" fill="#56d364"/>
 <rect x="677" y="1216" width="15" height="15" rx="2" fill="#56d364"/>
-<rect x="677" y="1234" width="15" height="15" rx="2" fill="#033a16"/>
+<rect x="677" y="1234" width="15" height="15" rx="2" fill="#182129"/>
 </g>
 <g class="reveal" style="animation-delay:2010ms">
 <text x="750" y="1164" font-size="14" fill="#adb8c3" font-weight="400" text-anchor="start">Less</text>
