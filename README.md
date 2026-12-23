@@ -24,7 +24,7 @@ Harshpreet Singh. Applied AI and backend engineering. 61 contributions across 9 
 
 Stack includes Python, JavaScript, TypeScript, HTML5, CSS, React, Android, Git, FastAPI, Streamlit, SQLite, MySQL, Docker, Cloudflare, Actions, Ollama.
 
-From January 1 through December 23, 2026, GitHub recorded 52 commits, 0 pull requests, 0 issues and 9 repositories created.
+From January 1 through December 23, 2026, GitHub recorded 52 commits and 9 repositories created. My public repositories have 12 stars in total, and my GitHub profile has 25 followers.
 
 Language share by code bytes across 11 public, non-fork repositories. JavaScript 34.8%, Python 26.4%, Java 12.7%, HTML 10.2%, C# 4.8%, TypeScript 4.7%, CSS 3.4%, Shell 2.0%, Dockerfile 0.6%, PowerShell 0.2%, Rust 0.1%, Batchfile 0.0%.
 

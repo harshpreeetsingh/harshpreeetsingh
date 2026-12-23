@@ -893,7 +893,7 @@
 <g class="reveal" style="animation-delay:1400ms">
 <rect x="44" y="851" width="10" height="10" rx="1" fill="#56d364"/>
 <text x="64" y="864" font-size="18" fill="#56d364" font-weight="700" text-anchor="start">GITHUB ACTIVITY</text>
-<text x="915" y="864" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="end">JAN 1 – DEC 23, 2026</text>
+<text x="915" y="864" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="end">AS OF DEC 23, 2026</text>
 </g>
 <g class="reveal" style="animation-delay:1460ms">
 <text x="53" y="926" font-size="36" fill="#eff5fa" font-weight="700" text-anchor="start">52</text>
@@ -901,13 +901,13 @@
 </g>
 <g class="reveal" style="animation-delay:1535ms">
 <rect x="249" y="891" width="1" height="60" rx="0" fill="#303a43"/>
-<text x="275" y="926" font-size="36" fill="#eff5fa" font-weight="700" text-anchor="start">0</text>
-<text x="275" y="958" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="start">Pull requests</text>
+<text x="275" y="926" font-size="36" fill="#eff5fa" font-weight="700" text-anchor="start">12</text>
+<text x="275" y="958" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="start">Total stars</text>
 </g>
 <g class="reveal" style="animation-delay:1610ms">
 <rect x="471" y="891" width="1" height="60" rx="0" fill="#303a43"/>
-<text x="497" y="926" font-size="36" fill="#eff5fa" font-weight="700" text-anchor="start">0</text>
-<text x="497" y="958" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="start">Issues</text>
+<text x="497" y="926" font-size="36" fill="#eff5fa" font-weight="700" text-anchor="start">25</text>
+<text x="497" y="958" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="start">Followers</text>
 </g>
 <g class="reveal" style="animation-delay:1685ms">
 <rect x="693" y="891" width="1" height="60" rx="0" fill="#303a43"/>
@@ -1482,10 +1482,10 @@
 <rect x="677" y="1126" width="15" height="15" rx="2" fill="#182129"/>
 <rect x="677" y="1144" width="15" height="15" rx="2" fill="#196c2e"/>
 <rect x="677" y="1162" width="15" height="15" rx="2" fill="#56d364"/>
-<rect x="677" y="1180" width="15" height="15" rx="2" fill="#033a16"/>
+<rect x="677" y="1180" width="15" height="15" rx="2" fill="#182129"/>
 <rect x="677" y="1198" width="15" height="15" rx="2" fill="#56d364"/>
 <rect x="677" y="1216" width="15" height="15" rx="2" fill="#56d364"/>
-<rect x="677" y="1234" width="15" height="15" rx="2" fill="#182129"/>
+<rect x="677" y="1234" width="15" height="15" rx="2" fill="#033a16"/>
 </g>
 <g class="reveal" style="animation-delay:2010ms">
 <text x="750" y="1164" font-size="14" fill="#adb8c3" font-weight="400" text-anchor="start">Less</text>

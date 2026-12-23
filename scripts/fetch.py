@@ -9,15 +9,16 @@ today=datetime.now(ZoneInfo('Asia/Kolkata')).date()
 first=today.replace(month=1,day=1)
 query="""query($start:DateTime!,$end:DateTime!,$calendar:DateTime!){
  user(login:"harshpreeetsingh"){
+  followers{totalCount}
   year:contributionsCollection(from:$start,to:$end){
-   totalCommitContributions totalPullRequestContributions totalIssueContributions totalRepositoryContributions
+   totalCommitContributions totalRepositoryContributions
    contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}
   }
   recent:contributionsCollection(from:$calendar,to:$end){
    contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}
   }
-  repositories(first:100,privacy:PUBLIC,isFork:false,ownerAffiliations:[OWNER]){
-   totalCount nodes{languages(first:100){totalSize edges{size node{name}}}}
+  repositories(first:100,privacy:PUBLIC,ownerAffiliations:[OWNER]){
+   totalCount nodes{isFork stargazerCount languages(first:100){totalSize edges{size node{name}}}}
   }
  }
 }"""
@@ -39,12 +40,18 @@ if any(days[k]!=v for k,v in recent.items() if k in days):raise ValueError('Cale
 repos=user['repositories']
 if len(repos['nodes'])!=repos['totalCount']:raise ValueError('Repository pagination required')
 sizes=Counter()
+originals=0
 for repo in repos['nodes']:
+ if repo['isFork']:continue
+ originals+=1
  languages=repo['languages']
  if sum(e['size'] for e in languages['edges'])!=languages['totalSize']:raise ValueError('Language pagination required')
  for e in languages['edges']:sizes[e['node']['name']]+=e['size']
 if not sum(sizes.values()):raise ValueError('No language data')
-stats={k:user['year']['total'+k+'Contributions'] for k in ['Commit','PullRequest','Issue','Repository']}
-data=dict(asof=str(today),stats=stats,days=days,recent=recent,languages=dict(sizes.most_common()),repos=repos['totalCount'])
+stats=dict(Commit=user['year']['totalCommitContributions'],
+           Stars=sum(repo['stargazerCount'] for repo in repos['nodes']),
+           Followers=user['followers']['totalCount'],
+           Repository=user['year']['totalRepositoryContributions'])
+data=dict(asof=str(today),stats=stats,days=days,recent=recent,languages=dict(sizes.most_common()),repos=originals)
 Path('assets/stats.json').write_text(json.dumps(data,indent=2)+'\n')
 print(today,stats,sum(days.values()),dict(sizes.most_common()))

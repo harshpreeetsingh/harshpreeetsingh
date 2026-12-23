@@ -34,11 +34,11 @@ work=[
  ('PRTC Alert','Punjab bus disruption alerts','Web Push'),
  ('Fieldwork','Six debugging interviews','Web Workers'),
  ('KapSync','Cadet schedules and duties','Python + MySQL')]
-stats=list(data['stats'].values())
+stats=[data['stats'][k] for k in ('Commit','Stars','Followers','Repository')]
 total=sum(days.values())
 active=sum(v>0 for v in days.values())
 last=sum(recent.values())
-names=['Commits','Pull requests','Issues','Repos created']
+names=['Commits','Total stars','Followers','Repos created']
 langs=data['languages']
 amount=sum(langs.values())
 shares=list(langs.items())[:5]
@@ -104,7 +104,7 @@ for i,(name,c,path) in enumerate(json.loads((A/'icons.json').read_text())):
 rule(824)
 reveal(1400)
 heading(44,864,'GITHUB ACTIVITY')
-txt(915,864,end.strftime('JAN 1 – %b %d, %Y').upper(),16,gray,False,'end')
+txt(915,864,end.strftime('AS OF %b %d, %Y').upper(),16,gray,False,'end')
 close()
 for i,num in enumerate(stats):
  reveal(1460+i*75)
@@ -165,5 +165,5 @@ for name,url in buttons:
  md.append(f'  <a href="{url}"><img src="./assets/{file}" alt="{name}" width="17%"></a>')
 md+=['</p>','','<details>','<summary>Projects, stack and GitHub stats in plain text</summary>','',desc,'']
 md+=['- **'+name+'** — '+what+' · '+tech for name,what,tech in work]
-md+=['','Stack includes '+', '.join(i[0] for i in json.loads((A/'icons.json').read_text()))+'.','',f'From January 1 through {end:%B %d, %Y}, GitHub recorded {stats[0]} commits, {stats[1]} pull requests, {stats[2]} issues and {stats[3]} repositories created.', '',f'Language share by code bytes across {data["repos"]} public, non-fork repositories. '+', '.join(f'{k} {v*100/amount:.1f}%' for k,v in langs.items())+'.', '',f'The last 10 weeks account for {last} contributions. Weekly totals from oldest to newest are '+', '.join(str(sum(list(recent.values())[i:i+7])) for i in range(0,70,7))+'.','','[Card inspiration](https://kbtech.ca/guide) · [Stack icons](https://simpleicons.org/)','','</details>','']
+md+=['','Stack includes '+', '.join(i[0] for i in json.loads((A/'icons.json').read_text()))+'.','',f'From January 1 through {end:%B %d, %Y}, GitHub recorded {stats[0]} commits and {stats[3]} repositories created. My public repositories have {stats[1]} stars in total, and my GitHub profile has {stats[2]} followers.', '',f'Language share by code bytes across {data["repos"]} public, non-fork repositories. '+', '.join(f'{k} {v*100/amount:.1f}%' for k,v in langs.items())+'.', '',f'The last 10 weeks account for {last} contributions. Weekly totals from oldest to newest are '+', '.join(str(sum(list(recent.values())[i:i+7])) for i in range(0,70,7))+'.','','[Card inspiration](https://kbtech.ca/guide) · [Stack icons](https://simpleicons.org/)','','</details>','']
 Path('README.md').write_text('\n'.join(md))
