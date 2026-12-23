@@ -924,32 +924,32 @@
 <g class="reveal" style="animation-delay:1720ms">
 <rect x="268" y="1055" width="12" height="12" rx="2" fill="#56d364"/>
 <text x="291" y="1067" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="start">JavaScript</text>
-<text x="465" y="1067" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">35.8%</text>
+<text x="465" y="1067" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">34.8%</text>
 </g>
 <g class="reveal" style="animation-delay:1780ms">
 <rect x="268" y="1087" width="12" height="12" rx="2" fill="#2ea043"/>
 <text x="291" y="1099" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="start">Python</text>
-<text x="465" y="1099" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">23.6%</text>
+<text x="465" y="1099" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">26.4%</text>
 </g>
 <g class="reveal" style="animation-delay:1840ms">
 <rect x="268" y="1119" width="12" height="12" rx="2" fill="#196c2e"/>
 <text x="291" y="1131" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="start">Java</text>
-<text x="465" y="1131" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">13.2%</text>
+<text x="465" y="1131" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">12.7%</text>
 </g>
 <g class="reveal" style="animation-delay:1900ms">
 <rect x="268" y="1151" width="12" height="12" rx="2" fill="#033a16"/>
 <text x="291" y="1163" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="start">HTML</text>
-<text x="465" y="1163" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">10.7%</text>
+<text x="465" y="1163" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">10.2%</text>
 </g>
 <g class="reveal" style="animation-delay:1960ms">
 <rect x="268" y="1183" width="12" height="12" rx="2" fill="#628a72"/>
 <text x="291" y="1195" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="start">C#</text>
-<text x="465" y="1195" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">5.1%</text>
+<text x="465" y="1195" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">4.8%</text>
 </g>
 <g class="reveal" style="animation-delay:2020ms">
 <rect x="268" y="1215" width="12" height="12" rx="2" fill="#414e57"/>
 <text x="291" y="1227" font-size="16" fill="#adb8c3" font-weight="400" text-anchor="start">Other</text>
-<text x="465" y="1227" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">11.6%</text>
+<text x="465" y="1227" font-size="16" fill="#eff5fa" font-weight="700" text-anchor="end">11.1%</text>
 </g>
 <g class="reveal" style="animation-delay:1660ms">
 <rect x="44" y="1055" width="8.5" height="8.5" rx="1" fill="#56d364"/>
@@ -1103,12 +1103,12 @@
 <rect x="204" y="1115" width="8.5" height="8.5" rx="1" fill="#56d364"/>
 <rect x="214" y="1115" width="8.5" height="8.5" rx="1" fill="#56d364"/>
 <rect x="224" y="1115" width="8.5" height="8.5" rx="1" fill="#56d364"/>
-<rect x="234" y="1115" width="8.5" height="8.5" rx="1" fill="#56d364"/>
+<rect x="234" y="1115" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
 </g>
 <g class="reveal" style="animation-delay:1814ms">
-<rect x="44" y="1125" width="8.5" height="8.5" rx="1" fill="#56d364"/>
-<rect x="54" y="1125" width="8.5" height="8.5" rx="1" fill="#56d364"/>
-<rect x="64" y="1125" width="8.5" height="8.5" rx="1" fill="#56d364"/>
+<rect x="44" y="1125" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
+<rect x="54" y="1125" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
+<rect x="64" y="1125" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
 <rect x="74" y="1125" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
 <rect x="84" y="1125" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
 <rect x="94" y="1125" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
@@ -1212,15 +1212,15 @@
 <rect x="194" y="1165" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
 <rect x="204" y="1165" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
 <rect x="214" y="1165" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
-<rect x="224" y="1165" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
-<rect x="234" y="1165" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
+<rect x="224" y="1165" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
+<rect x="234" y="1165" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
 </g>
 <g class="reveal" style="animation-delay:1924ms">
-<rect x="44" y="1175" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
-<rect x="54" y="1175" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
-<rect x="64" y="1175" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
-<rect x="74" y="1175" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
-<rect x="84" y="1175" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
+<rect x="44" y="1175" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
+<rect x="54" y="1175" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
+<rect x="64" y="1175" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
+<rect x="74" y="1175" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
+<rect x="84" y="1175" width="8.5" height="8.5" rx="1" fill="#2ea043"/>
 <rect x="94" y="1175" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
 <rect x="104" y="1175" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
 <rect x="114" y="1175" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
@@ -1271,10 +1271,10 @@
 <rect x="124" y="1195" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
 <rect x="134" y="1195" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
 <rect x="144" y="1195" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
-<rect x="154" y="1195" width="8.5" height="8.5" rx="1" fill="#033a16"/>
-<rect x="164" y="1195" width="8.5" height="8.5" rx="1" fill="#033a16"/>
-<rect x="174" y="1195" width="8.5" height="8.5" rx="1" fill="#033a16"/>
-<rect x="184" y="1195" width="8.5" height="8.5" rx="1" fill="#033a16"/>
+<rect x="154" y="1195" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
+<rect x="164" y="1195" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
+<rect x="174" y="1195" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
+<rect x="184" y="1195" width="8.5" height="8.5" rx="1" fill="#196c2e"/>
 <rect x="194" y="1195" width="8.5" height="8.5" rx="1" fill="#033a16"/>
 <rect x="204" y="1195" width="8.5" height="8.5" rx="1" fill="#033a16"/>
 <rect x="214" y="1195" width="8.5" height="8.5" rx="1" fill="#033a16"/>
@@ -1317,9 +1317,9 @@
 <rect x="144" y="1215" width="8.5" height="8.5" rx="1" fill="#033a16"/>
 <rect x="154" y="1215" width="8.5" height="8.5" rx="1" fill="#033a16"/>
 <rect x="164" y="1215" width="8.5" height="8.5" rx="1" fill="#033a16"/>
-<rect x="174" y="1215" width="8.5" height="8.5" rx="1" fill="#628a72"/>
-<rect x="184" y="1215" width="8.5" height="8.5" rx="1" fill="#628a72"/>
-<rect x="194" y="1215" width="8.5" height="8.5" rx="1" fill="#628a72"/>
+<rect x="174" y="1215" width="8.5" height="8.5" rx="1" fill="#033a16"/>
+<rect x="184" y="1215" width="8.5" height="8.5" rx="1" fill="#033a16"/>
+<rect x="194" y="1215" width="8.5" height="8.5" rx="1" fill="#033a16"/>
 <rect x="204" y="1215" width="8.5" height="8.5" rx="1" fill="#628a72"/>
 <rect x="214" y="1215" width="8.5" height="8.5" rx="1" fill="#628a72"/>
 <rect x="224" y="1215" width="8.5" height="8.5" rx="1" fill="#628a72"/>
@@ -1340,8 +1340,8 @@
 <rect x="154" y="1225" width="8.5" height="8.5" rx="1" fill="#628a72"/>
 <rect x="164" y="1225" width="8.5" height="8.5" rx="1" fill="#628a72"/>
 <rect x="174" y="1225" width="8.5" height="8.5" rx="1" fill="#628a72"/>
-<rect x="184" y="1225" width="8.5" height="8.5" rx="1" fill="#414e57"/>
-<rect x="194" y="1225" width="8.5" height="8.5" rx="1" fill="#414e57"/>
+<rect x="184" y="1225" width="8.5" height="8.5" rx="1" fill="#628a72"/>
+<rect x="194" y="1225" width="8.5" height="8.5" rx="1" fill="#628a72"/>
 <rect x="204" y="1225" width="8.5" height="8.5" rx="1" fill="#414e57"/>
 <rect x="214" y="1225" width="8.5" height="8.5" rx="1" fill="#414e57"/>
 <rect x="224" y="1225" width="8.5" height="8.5" rx="1" fill="#414e57"/>
@@ -1482,10 +1482,10 @@
 <rect x="677" y="1126" width="15" height="15" rx="2" fill="#182129"/>
 <rect x="677" y="1144" width="15" height="15" rx="2" fill="#196c2e"/>
 <rect x="677" y="1162" width="15" height="15" rx="2" fill="#56d364"/>
-<rect x="677" y="1180" width="15" height="15" rx="2" fill="#182129"/>
+<rect x="677" y="1180" width="15" height="15" rx="2" fill="#033a16"/>
 <rect x="677" y="1198" width="15" height="15" rx="2" fill="#56d364"/>
 <rect x="677" y="1216" width="15" height="15" rx="2" fill="#56d364"/>
-<rect x="677" y="1234" width="15" height="15" rx="2" fill="#033a16"/>
+<rect x="677" y="1234" width="15" height="15" rx="2" fill="#182129"/>
 </g>
 <g class="reveal" style="animation-delay:2010ms">
 <text x="750" y="1164" font-size="14" fill="#adb8c3" font-weight="400" text-anchor="start">Less</text>

@@ -26,7 +26,7 @@ Stack includes Python, JavaScript, TypeScript, HTML5, CSS, React, Android, Git, 
 
 From January 1 through December 23, 2026, GitHub recorded 52 commits, 0 pull requests, 0 issues and 9 repositories created.
 
-Language share by code bytes across 11 public, non-fork repositories. JavaScript 35.8%, Python 23.6%, Java 13.2%, HTML 10.7%, C# 5.1%, TypeScript 4.9%, CSS 3.6%, Shell 2.1%, Dockerfile 0.6%, PowerShell 0.2%, Rust 0.1%, Batchfile 0.0%.
+Language share by code bytes across 11 public, non-fork repositories. JavaScript 34.8%, Python 26.4%, Java 12.7%, HTML 10.2%, C# 4.8%, TypeScript 4.7%, CSS 3.4%, Shell 2.0%, Dockerfile 0.6%, PowerShell 0.2%, Rust 0.1%, Batchfile 0.0%.
 
 The last 10 weeks account for 60 contributions. Weekly totals from oldest to newest are 0, 0, 0, 0, 0, 0, 0, 0, 13, 47.
 
