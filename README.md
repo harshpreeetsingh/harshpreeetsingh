@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile.png">
-  <img src="./assets/profile.svg" width="100%" alt="Harshpreet Singh. Applied AI and backend engineering. 171 contributions across 11 active days in 2026.">
+  <img src="./assets/profile.svg" width="100%" alt="Harshpreet Singh. Applied AI and backend engineering. 174 contributions across 11 active days in 2026.">
 </picture>
 
 <p align="center">
@@ -14,7 +14,7 @@
 <details>
 <summary>Projects, stack and GitHub stats in plain text</summary>
 
-Harshpreet Singh. Applied AI and backend engineering. 171 contributions across 11 active days in 2026.
+Harshpreet Singh. Applied AI and backend engineering. 174 contributions across 11 active days in 2026.
 
 - **ReplayGate** — Compare prompt changes · Regression checks
 - **MetricDesk** — Query CSVs in plain English · Semantic matching
@@ -24,11 +24,11 @@ Harshpreet Singh. Applied AI and backend engineering. 171 contributions across 1
 
 Stack includes Python, JavaScript, TypeScript, HTML5, CSS, React, Android, Git, FastAPI, Streamlit, SQLite, MySQL, Docker, Cloudflare, Actions, Ollama.
 
-From January 1 through December 24, 2026, GitHub recorded 105 commits and 34 repositories created. My public repositories have 87 stars in total, and my GitHub profile has 28 followers.
+From January 1 through December 24, 2026, GitHub recorded 107 commits and 35 repositories created. My public repositories have 87 stars in total, and my GitHub profile has 28 followers.
 
-Language share by code bytes across 22 public, non-fork repositories. JavaScript 35.7%, Python 20.3%, Java 12.0%, HTML 10.7%, Rust 7.9%, CSS 3.9%, C# 3.7%, TypeScript 3.6%, Shell 1.6%, Dockerfile 0.5%, PowerShell 0.2%, Batchfile 0.0%.
+Language share by code bytes across 23 public, non-fork repositories. JavaScript 35.5%, Python 20.2%, Java 12.0%, HTML 10.6%, Rust 8.3%, CSS 3.9%, C# 3.7%, TypeScript 3.6%, Shell 1.6%, Dockerfile 0.5%, PowerShell 0.2%, Batchfile 0.0%.
 
-The last 10 weeks account for 170 contributions. Weekly totals from oldest to newest are 0, 0, 0, 0, 0, 0, 0, 4, 9, 157.
+The last 10 weeks account for 173 contributions. Weekly totals from oldest to newest are 0, 0, 0, 0, 0, 0, 0, 4, 9, 160.
 
 [Card inspiration](https://kbtech.ca/guide) · [Stack icons](https://simpleicons.org/)
 
