@@ -26,6 +26,12 @@ Ask a question about a CSV and inspect the calculation. The app checks the model
 - [RowWitness](https://github.com/harshpreeetsingh/RowWitness) — Check CSV migrations without printing sensitive row values.
 - [PRTC Alert](https://github.com/harshpreeetsingh/PRTC-Alert) — Get alerts about bus disruptions in Punjab.
 
+## AI engineering
+
+- **Model evaluation** — ReplayGate blocks a release when a previously correct answer becomes a miss, even if overall accuracy improves. [Regression test](https://github.com/harshpreeetsingh/ReplayGate/blob/main/test_demo.py)
+- **Semantic search** — MetricDesk matches words like “town” to CSV columns like “city” using [MiniLM in the browser](https://github.com/harshpreeetsingh/MetricDesk/blob/main/docs/inference.js) or [BGE Small on Cloudflare Workers AI](https://github.com/harshpreeetsingh/MetricDesk/blob/main/edge/worker.js).
+- **Structured outputs** — In MetricDesk’s Python API, I use Ollama with Qwen 2.5 to propose a query plan. The API validates the plan and builds the SQL for SQLite. [Query validation](https://github.com/harshpreeetsingh/MetricDesk/blob/main/main.py#L161-L216)
+
 ## Merged contributions
 
 - **[Flask-Babel #254](https://github.com/python-babel/flask-babel/pull/254)** — Fixed formatting of lazy translations and tested the same object in English and German request contexts.
