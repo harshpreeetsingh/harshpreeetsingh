@@ -14,5 +14,5 @@ for v in vals[:5]+([sum(vals[5:])] if len(vals)>5 else []):
  if f'>{100*v/sum(vals):.1f}%</text>' not in content:raise ValueError('Share mismatch')
 md=Path('README.md').read_text()
 rendered=subprocess.check_output([os.getenv('GH_BIN','gh'),'api','markdown','--input','-'],input=json.dumps(dict(text=md,mode='gfm',context='harshpreeetsingh/harshpreeetsingh')).encode()).decode()
-if '<picture' not in rendered or 'prefers-reduced-motion' not in rendered or rendered.count('<img')!=6 or not all(link in rendered for link in re.findall(r'href="([^"]+)"',md)):raise ValueError('Markdown check failed')
+if '<picture' not in rendered or 'prefers-reduced-motion' not in rendered or rendered.count('<img')!=7 or 'alt="Profile views"' not in rendered or not all(link in rendered for link in re.findall(r'href="([^"]+)"',md)):raise ValueError('Markdown check failed')
 print('SVG, stats, responsive picture and five links verified')

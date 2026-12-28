@@ -4,6 +4,8 @@
 
 [Portfolio](https://harshpreeetsingh.github.io/Fieldwork/portfolio.html) · [Résumé (PDF)](https://harshpreeetsingh.github.io/Fieldwork/Harshpreet-Singh-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harshpreeetsingh) · [Email](mailto:harshs7879@gmail.com)
 
+![Profile views](https://komarev.com/ghpvc/?username=harshpreeetsingh&label=Profile%20views&color=1f6feb&style=flat)
+
 I build tools that help engineers decide when to ship. In one [ReplayGate comparison](https://github.com/harshpreeetsingh/ReplayGate/blob/main/comparison.json), the larger model answered seven more banking queries correctly out of 30, but p95 latency rose from 90 to 574 ms. [Try your own latency budget](https://harshpreeetsingh.github.io/Fieldwork/portfolio.html).
 
 ## Selected work
