@@ -51,7 +51,7 @@ Ask a question about a CSV and inspect the calculation. The app checks the model
 
 ### Design and media
 
-<img src="assets/figma.svg" width="92" alt="Figma"> <img src="assets/canva.svg" width="92" alt="Canva"> <img src="assets/blender.svg" width="92" alt="Blender"> <img src="assets/aftereffects.svg" width="92" alt="After Effects"> <img src="assets/premierepro.svg" width="92" alt="Premiere Pro">
+<img src="assets/figma.svg" width="92" alt="Figma"> <img src="assets/canva.svg" width="92" alt="Canva"> <img src="assets/aftereffects.svg" width="92" alt="After Effects"> <img src="assets/premierepro.svg" width="92" alt="Premiere Pro">
 
 ## GitHub activity
 
