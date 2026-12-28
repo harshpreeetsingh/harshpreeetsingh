@@ -155,7 +155,7 @@ close()
 add('</svg>')
 (A/'profile.svg').write_text('\n'.join(out)+'\n')
 buttons=[('Portfolio','https://harshpreeetsingh.github.io/Fieldwork/portfolio.html'),('LinkedIn','https://www.linkedin.com/in/harshpreeetsingh'),('ReplayGate','https://replaygate-ai.kindly-snowboard.workers.dev/'),('MetricDesk','https://metricdesk-ai.kindly-snowboard.workers.dev/'),('PRTC Alert','https://prtc-alerts.kindly-snowboard.workers.dev/')]
-intro = '# Harshpreet Singh\n\nBackend & applied AI · B.E. Computer Science and Engineering, Thapar 2026\n\n[Portfolio](https://harshpreeetsingh.github.io/Fieldwork/portfolio.html) · [Résumé (PDF)](https://harshpreeetsingh.github.io/Fieldwork/Harshpreet-Singh-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harshpreeetsingh)\n\nI build tools for evaluating models and shipping software. Try the [interactive latency comparison](https://harshpreeetsingh.github.io/Fieldwork/portfolio.html) or browse [GitStore](https://harshpreeetsingh.github.io/Git-Store/app/).\n\n**Merged contributions** · [Flask-Babel formatting fix](https://github.com/python-babel/flask-babel/pull/254) · [Verity input validation](https://github.com/Wareeday/Verity-LLM-Verification/pull/24) · [Verity API errors](https://github.com/Wareeday/Verity-LLM-Verification/pull/25)\n\n'
+intro = Path('scripts/intro.md').read_text()
 md=intro.splitlines()+['<picture>','  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile.png">',f'  <img src="./assets/profile.svg" width="100%" alt="{desc}">','</picture>','','<p align="center">']
 for name,url in buttons:
  file=name.lower().replace(' ','-')+'.svg'
@@ -165,7 +165,7 @@ for name,url in buttons:
  add('</svg>')
  (A/file).write_text(''.join(out)+'\n')
  md.append(f'  <a href="{url}"><img src="./assets/{file}" alt="{name}" width="17%"></a>')
-md+=['</p>','','<details>','<summary>Projects, stack and GitHub stats in plain text</summary>','',desc,'']
+md+=['</p>','',desc,'']
 md+=['- **'+name+'** — '+what+' · '+tech for name,what,tech in work]
 md+=['','Stack includes '+', '.join(i[0] for i in json.loads((A/'icons.json').read_text()))+'.','',f'From January 1 through {end:%B %d, %Y}, GitHub recorded {stats[0]} commits and {stats[3]} repositories created. My public repositories have {stats[1]} stars in total, and my GitHub profile has {stats[2]} followers.', '',f'Language share by code bytes across {data["repos"]} public, non-fork repositories. '+', '.join(f'{k} {v*100/amount:.1f}%' for k,v in langs.items())+'.', '',f'The last 10 weeks account for {last} contributions. Weekly totals from oldest to newest are '+', '.join(str(sum(list(recent.values())[i:i+7])) for i in range(0,70,7))+'.','','[Card inspiration](https://kbtech.ca/guide) · [Stack icons](https://simpleicons.org/)','','</details>','']
 Path('README.md').write_text('\n'.join(md))
