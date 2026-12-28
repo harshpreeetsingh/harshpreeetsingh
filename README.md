@@ -4,7 +4,15 @@
 
 <p align="center"><a href="https://instagram.com/haxrshz"><img src="assets/instagram.png" alt="Instagram" width="40" height="40"></a> &nbsp; <a href="https://www.linkedin.com/in/harshpreeetsingh"><img src="assets/linkedin.webp" alt="LinkedIn" width="40" height="40"></a> &nbsp; <a href="https://x.com/haxrshz"><img src="assets/x.webp" alt="X" width="40" height="40"></a> &nbsp; <a href="mailto:harshs7879@gmail.com"><img src="assets/gmail.webp" alt="Gmail" width="40" height="40"></a></p>
 
-I build tools for testing AI systems and finding open-source software. I’m based in Punjab, India, and study computer science at Thapar Institute of Engineering and Technology (B.E. 2026).
+I build AI evaluation tools and automate release checks. I use n8n for workflow automation and GitHub Actions for testing. I’m based in Punjab, India, and study computer science at Thapar Institute of Engineering and Technology (B.E. 2026).
+
+## AI engineering and automation
+
+<img src="assets/n8n.svg" width="92" alt="n8n"> <img src="assets/githubactions.svg" width="92" alt="Actions"> <img src="assets/ollama.svg" width="92" alt="Ollama"> <img src="assets/qwen.svg" width="92" alt="Qwen 2.5"> <img src="assets/huggingface.svg" width="92" alt="Transformers.js"> <img src="assets/onnx.svg" width="92" alt="ONNX"> <img src="assets/baai.svg" width="92" alt="BGE Small"> <img src="assets/cloudflare.svg" width="92" alt="Workers AI">
+
+- **Automated evaluation** — [GitHub Actions](https://github.com/harshpreeetsingh/ReplayGate/blob/main/.github/workflows/check.yml) tests ReplayGate’s release rule on pushes and pull requests. ReplayGate flags a regression when a previously correct answer becomes a miss, even if overall accuracy improves. [Regression test](https://github.com/harshpreeetsingh/ReplayGate/blob/main/test_demo.py)
+- **Embedding models** — MetricDesk matches words like “town” to CSV columns like “city” using [MiniLM in the browser](https://github.com/harshpreeetsingh/MetricDesk/blob/main/docs/inference.js) or [BGE Small on Cloudflare Workers AI](https://github.com/harshpreeetsingh/MetricDesk/blob/main/edge/worker.js).
+- **Structured outputs** — In MetricDesk’s Python API, I use Ollama with Qwen 2.5 to propose a query plan. The API validates the plan and builds the SQL for SQLite. [Query validation](https://github.com/harshpreeetsingh/MetricDesk/blob/main/main.py#L161-L216)
 
 ## Selected projects
 
@@ -25,12 +33,6 @@ Ask a question about a CSV and inspect the calculation. The app checks the model
 - [Fieldwork](https://github.com/harshpreeetsingh/Fieldwork) — Practice six debugging interviews in your browser.
 - [RowWitness](https://github.com/harshpreeetsingh/RowWitness) — Check CSV migrations without printing sensitive row values.
 - [PRTC Alert](https://github.com/harshpreeetsingh/PRTC-Alert) — Get alerts about bus disruptions in Punjab.
-
-## AI engineering
-
-- **Model evaluation** — ReplayGate blocks a release when a previously correct answer becomes a miss, even if overall accuracy improves. [Regression test](https://github.com/harshpreeetsingh/ReplayGate/blob/main/test_demo.py)
-- **Semantic search** — MetricDesk matches words like “town” to CSV columns like “city” using [MiniLM in the browser](https://github.com/harshpreeetsingh/MetricDesk/blob/main/docs/inference.js) or [BGE Small on Cloudflare Workers AI](https://github.com/harshpreeetsingh/MetricDesk/blob/main/edge/worker.js).
-- **Structured outputs** — In MetricDesk’s Python API, I use Ollama with Qwen 2.5 to propose a query plan. The API validates the plan and builds the SQL for SQLite. [Query validation](https://github.com/harshpreeetsingh/MetricDesk/blob/main/main.py#L161-L216)
 
 ## Merged contributions
 
@@ -63,6 +65,6 @@ Ask a question about a CSV and inspect the calculation. The app checks the model
 
 <img width="100%" src="assets/activity.svg" alt="256 contributions, 15 active days, 108 stars and 31 followers">
 
-<sub>Contributions and active days for 2026 through 29 Dec · [Stack icons](https://github.com/devicons/devicon)</sub>
+<sub>Contributions and active days for 2026 through 29 Dec · [Devicon](https://github.com/devicons/devicon) · [Lobe Icons](https://github.com/lobehub/lobe-icons) · [Simple Icons](https://simpleicons.org/)</sub>
 
 ![Profile views](https://komarev.com/ghpvc/?username=harshpreeetsingh&label=Profile%20views&color=1f6feb&style=flat)

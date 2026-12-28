@@ -39,7 +39,7 @@ Path('README.md').write_text(intro+f'''
 
 <img width="100%" src="assets/activity.svg" alt="{total} contributions, {active} active days, {stats[1]} stars and {stats[2]} followers">
 
-<sub>Contributions and active days for {end.year} through {end:%d %b} · [Stack icons](https://github.com/devicons/devicon)</sub>
+<sub>Contributions and active days for {end.year} through {end:%d %b} · [Devicon](https://github.com/devicons/devicon) · [Lobe Icons](https://github.com/lobehub/lobe-icons) · [Simple Icons](https://simpleicons.org/)</sub>
 
 ![Profile views](https://komarev.com/ghpvc/?username=harshpreeetsingh&label=Profile%20views&color=1f6feb&style=flat)
 ''')
