@@ -4,7 +4,7 @@
 
 <p align="center"><a href="https://instagram.com/haxrshz"><img src="assets/instagram.png" alt="Instagram" width="40" height="40"></a> &nbsp; <a href="https://www.linkedin.com/in/harshpreeetsingh"><img src="assets/linkedin.webp" alt="LinkedIn" width="40" height="40"></a> &nbsp; <a href="https://x.com/haxrshz"><img src="assets/x.webp" alt="X" width="40" height="40"></a> &nbsp; <a href="mailto:harshs7879@gmail.com"><img src="assets/gmail.webp" alt="Gmail" width="40" height="40"></a></p>
 
-I build AI evaluation tools and automate release checks. I use n8n for workflow automation and GitHub Actions for testing. I’m based in Punjab, India, and study computer science at Thapar Institute of Engineering and Technology (B.E. 2026).
+I build AI evaluation tools and automate release checks. I built [ThreadBrief](https://github.com/harshpreeetsingh/ThreadBrief) with n8n to sort GitHub notifications into review requests, mentions and CI alerts. I’m based in Punjab, India, and study computer science at Thapar Institute of Engineering and Technology (B.E. 2026).
 
 ## AI engineering and automation
 
