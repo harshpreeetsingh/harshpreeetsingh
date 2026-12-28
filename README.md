@@ -1,3 +1,13 @@
+# Harshpreet Singh
+
+Backend & applied AI · B.E. Computer Science and Engineering, Thapar 2026
+
+[Portfolio](https://harshpreeetsingh.github.io/Fieldwork/portfolio.html) · [Résumé (PDF)](https://harshpreeetsingh.github.io/Fieldwork/Harshpreet-Singh-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harshpreeetsingh)
+
+I build tools for evaluating models and shipping software. Try the [interactive latency comparison](https://harshpreeetsingh.github.io/Fieldwork/portfolio.html) or browse [GitStore](https://harshpreeetsingh.github.io/Git-Store/app/).
+
+**Merged contributions** · [Flask-Babel formatting fix](https://github.com/python-babel/flask-babel/pull/254) · [Verity input validation](https://github.com/Wareeday/Verity-LLM-Verification/pull/24) · [Verity API errors](https://github.com/Wareeday/Verity-LLM-Verification/pull/25)
+
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile.png">
   <img src="./assets/profile.svg" width="100%" alt="Harshpreet Singh. Applied AI and backend engineering. 240 contributions across 14 active days in 2026.">

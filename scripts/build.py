@@ -155,7 +155,8 @@ close()
 add('</svg>')
 (A/'profile.svg').write_text('\n'.join(out)+'\n')
 buttons=[('Portfolio','https://harshpreeetsingh.github.io/Fieldwork/portfolio.html'),('LinkedIn','https://www.linkedin.com/in/harshpreeetsingh'),('ReplayGate','https://replaygate-ai.kindly-snowboard.workers.dev/'),('MetricDesk','https://metricdesk-ai.kindly-snowboard.workers.dev/'),('PRTC Alert','https://prtc-alerts.kindly-snowboard.workers.dev/')]
-md=['<picture>','  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile.png">',f'  <img src="./assets/profile.svg" width="100%" alt="{desc}">','</picture>','','<p align="center">']
+intro = '# Harshpreet Singh\n\nBackend & applied AI · B.E. Computer Science and Engineering, Thapar 2026\n\n[Portfolio](https://harshpreeetsingh.github.io/Fieldwork/portfolio.html) · [Résumé (PDF)](https://harshpreeetsingh.github.io/Fieldwork/Harshpreet-Singh-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/harshpreeetsingh)\n\nI build tools for evaluating models and shipping software. Try the [interactive latency comparison](https://harshpreeetsingh.github.io/Fieldwork/portfolio.html) or browse [GitStore](https://harshpreeetsingh.github.io/Git-Store/app/).\n\n**Merged contributions** · [Flask-Babel formatting fix](https://github.com/python-babel/flask-babel/pull/254) · [Verity input validation](https://github.com/Wareeday/Verity-LLM-Verification/pull/24) · [Verity API errors](https://github.com/Wareeday/Verity-LLM-Verification/pull/25)\n\n'
+md=intro.splitlines()+['<picture>','  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile.png">',f'  <img src="./assets/profile.svg" width="100%" alt="{desc}">','</picture>','','<p align="center">']
 for name,url in buttons:
  file=name.lower().replace(' ','-')+'.svg'
  out=[svg(146,40,name,'Open '+name)]
