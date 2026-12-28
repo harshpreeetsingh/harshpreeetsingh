@@ -443,15 +443,16 @@
     "2026-12-28": 3
   },
   "languages": {
-    "JavaScript": 147588,
-    "Python": 95136,
-    "Java": 48990,
+    "JavaScript": 154883,
+    "Python": 96132,
+    "Java": 50428,
+    "TypeScript": 47154,
     "HTML": 43603,
     "Rust": 36447,
-    "CSS": 19813,
-    "TypeScript": 17683,
-    "C#": 15126,
-    "Shell": 6355,
+    "CSS": 26557,
+    "C#": 19439,
+    "Shell": 10087,
+    "Swift": 2329,
     "Dockerfile": 1932,
     "PowerShell": 717,
     "Batchfile": 44
