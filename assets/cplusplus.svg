@@ -1,7 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="92" height="80" viewBox="0 0 92 80"><rect width="92" height="80" rx="9" fill="#0d1117"/><svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" x="26" y="9" width="40" height="40">
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="80" viewBox="0 0 92 80"><rect width="92" height="80" rx="9" fill="#0d1117"/><svg x="19" y="1" width="54" height="54" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs>
+ <linearGradient id="glass" x2=".22" y2="1"><stop stop-color="#485565"/><stop offset=".43" stop-color="#293442"/><stop offset=".88" stop-color="#19212c"/><stop offset="1" stop-color="#262f3b"/></linearGradient>
+ <linearGradient id="rim" x1=".25" y1="0" x2=".65" y2="1"><stop stop-color="#a6b5c6"/><stop offset=".23" stop-color="#65717e"/><stop offset=".6" stop-color="#303946"/><stop offset=".93" stop-color="#465262"/><stop offset="1" stop-color="#758091"/></linearGradient>
+ <radialGradient id="shine" cx=".29" cy="0" r=".75"><stop stop-color="white" stop-opacity=".16"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+ <filter id="lift" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="1.5" stdDeviation="1.2" flood-opacity=".55"/></filter>
+ </defs><path d="M32 1 C46 1 53 1 58.2 6.2 C63 11 63 18 63 32 C63 46 63 53 58 58 C53 63 46 63 32 63 C18 63 11 63 6 58 C1 53 1 46 1 32 C1 18 1 11 6 6 C11 1 18 1 32 1Z" fill="url(#glass)" stroke="url(#rim)" stroke-width=".85"/>
+ <path d="M3 31 Q2 12 8 7 Q13 2 32 2 Q53 2 57 7 Q60 10 61 16 Q39 11 3 31" fill="url(#shine)"/>
+ <path d="M6 8 Q10 1 31 1.5" stroke="white" stroke-opacity=".48" stroke-width=".65" fill="none"/>
+ <g filter="url(#lift)"><svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" x="13" y="13" width="38" height="38">
   <path fill="#00599c" d="M118.766 95.82c.89-1.543 1.441-3.28 1.441-4.843V36.78c0-1.558-.55-3.297-1.441-4.84l-55.32 31.94Zm0 0"/>
   <path fill="#004482" d="m68.36 126.586 46.933-27.094c1.352-.781 2.582-2.129 3.473-3.672l-55.32-31.94L8.12 95.82c.89 1.543 2.121 2.89 3.473 3.672l46.933 27.094c2.703 1.562 7.13 1.562 9.832 0Zm0 0"/>
   <path fill="#659ad2" d="M118.766 31.941c-.891-1.546-2.121-2.894-3.473-3.671L68.359 1.172c-2.703-1.563-7.129-1.563-9.832 0L11.594 28.27C8.89 29.828 6.68 33.66 6.68 36.78v54.196c0 1.562.55 3.3 1.441 4.843L63.445 63.88Zm0 0"/>
   <path fill="#fff" d="M63.445 26.035c-20.867 0-37.843 16.977-37.843 37.844s16.976 37.844 37.843 37.844c13.465 0 26.024-7.247 32.77-18.91L79.84 73.335c-3.38 5.84-9.66 9.465-16.395 9.465-10.433 0-18.922-8.488-18.922-18.922 0-10.434 8.49-18.922 18.922-18.922 6.73 0 13.017 3.629 16.39 9.465l16.38-9.477c-6.75-11.664-19.305-18.91-32.77-18.91zM92.88 57.57v4.207h-4.207v4.203h4.207v4.207h4.203V65.98h4.203v-4.203h-4.203V57.57H92.88zm15.766 0v4.207h-4.204v4.203h4.204v4.207h4.207V65.98h4.203v-4.203h-4.203V57.57h-4.207z"/>
-</svg>
+</svg></g></svg>
 <text x="46" y="70" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#dae3ed">C++</text></svg>
