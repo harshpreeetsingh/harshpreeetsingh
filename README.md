@@ -63,10 +63,8 @@ Ask a question about a CSV and inspect the calculation. The app checks the model
 
 ## GitHub activity
 
-<img width="100%" src="assets/activity.svg" alt="303 contributions, 15 active days, 108 stars and 31 followers">
+<img width="100%" src="assets/activity.svg" alt="309 contributions, 16 active days, 108 stars and 31 followers">
 
-<sub>Contributions and active days for 2026 through 29 Dec · [Devicon](https://github.com/devicons/devicon) · [Lobe Icons](https://github.com/lobehub/lobe-icons) · [Simple Icons](https://simpleicons.org/)</sub>
+<sub>Contributions and active days for 2026 through 30 Dec · [Devicon](https://github.com/devicons/devicon) · [Lobe Icons](https://github.com/lobehub/lobe-icons) · [Simple Icons](https://simpleicons.org/)</sub>
 
 ![Profile views](https://komarev.com/ghpvc/?username=harshpreeetsingh&label=Profile%20views&color=1f6feb&style=flat)
-
-<p align="center"><img src="https://komarev.com/ghpvc/?username=harshpreeetsingh&style=flat-square&color=0e75b6&label=Profile%20views" alt="Profile views"></p>
