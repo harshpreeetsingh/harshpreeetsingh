@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://harshpreeetsingh.github.io/Fieldwork/portfolio.html">Portfolio</a> · <a href="https://harshpreeetsingh.github.io/Fieldwork/Harshpreet-Singh-Resume.pdf">Resume</a></p>
 
-<p align="center"><a href="https://instagram.com/haxrshz"><img src="assets/instagram.png" alt="Instagram" width="40" height="40"></a> &nbsp; <a href="https://www.linkedin.com/in/harshpreeetsingh"><img src="assets/linkedin.webp" alt="LinkedIn" width="40" height="40"></a> &nbsp; <a href="https://x.com/haxrshz"><img src="assets/x.webp" alt="X" width="40" height="40"></a> &nbsp; <a href="mailto:harshs7879@gmail.com"><img src="assets/gmail.webp" alt="Gmail" width="40" height="40"></a></p>
+<p align="center"><a href="https://instagram.com/haxrshz"><img src="assets/instagram.png" alt="Instagram" width="40" height="40"></a> &nbsp; <a href="https://www.linkedin.com/in/harshpreeetsingh"><img src="assets/linkedin.webp" alt="LinkedIn" width="40" height="40"></a> &nbsp; <a href="https://x.com/haxrshz"><img src="assets/x.webp" alt="X" width="40" height="40"></a> &nbsp; <a href="mailto:harshs7879@gmail.com"><img src="assets/gmail.webp" alt="Gmail" width="40" height="40"></a> &nbsp; <a href="https://discord.gg/yzRuSd8bgT"><img src="assets/discord.webp" alt="Discord" width="40" height="40"></a></p>
 
 I build AI evaluation tools and automate release checks. I built [ThreadBrief](https://github.com/harshpreeetsingh/ThreadBrief) with n8n to sort GitHub notifications into review requests, mentions and CI alerts. I’m based in Punjab, India, and study computer science at Thapar Institute of Engineering and Technology (B.E. 2026).
 
