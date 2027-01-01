@@ -1,10 +1,37 @@
-<img width="100%" src="assets/hero.svg" alt="Harshpreet Singh · Applied AI and backend engineering">
+<img width="100%" src="assets/hero.svg" alt="Harshpreet Singh · Applied AI, systems and backend">
 
 <p align="center"><a href="https://harshpreeetsingh.github.io/Fieldwork/portfolio.html">Portfolio</a> · <a href="https://harshpreeetsingh.github.io/Fieldwork/Harshpreet-Singh-Resume.pdf">Resume</a></p>
 
 <p align="center"><a href="https://instagram.com/haxrshz"><img src="assets/instagram.png" alt="Instagram" width="40" height="40"></a> &nbsp; <a href="https://www.linkedin.com/in/harshpreeetsingh"><img src="assets/linkedin.webp" alt="LinkedIn" width="40" height="40"></a> &nbsp; <a href="https://x.com/haxrshz"><img src="assets/x.webp" alt="X" width="40" height="40"></a> &nbsp; <a href="mailto:harshs7879@gmail.com"><img src="assets/gmail.webp" alt="Gmail" width="40" height="40"></a> &nbsp; <a href="https://discord.gg/yzRuSd8bgT"><img src="assets/discord.webp" alt="Discord" width="40" height="40"></a></p>
 
-I build AI evaluation tools and automate release checks. I built [ThreadBrief](https://github.com/harshpreeetsingh/ThreadBrief) with n8n to sort GitHub notifications into review requests, mentions and CI alerts. I’m based in Punjab, India, and study computer science at Thapar Institute of Engineering and Technology (B.E. 2026).
+Final-year CSE student at Thapar Institute of Engineering and Technology (B.E. 2026), based in Punjab. I build evaluation tools for LLM changes, local inference utilities in Rust, and backend services that check model output before it runs.
+
+I also built [ThreadBrief](https://github.com/harshpreeetsingh/ThreadBrief) with n8n to sort GitHub notifications into review requests, mentions and CI alerts.
+
+## Selected projects
+
+- **[ReplayGate](https://github.com/harshpreeetsingh/ReplayGate)** — Holds a release when a prompt or model change turns a previously correct ticket into a miss; on 30 BANKING77 queries, Qwen 2.5 Coder 7B scored 29/30 against 22/30 for 0.5B, with p95 rising from 90 ms to 574 ms. [Results](https://github.com/harshpreeetsingh/ReplayGate/blob/main/comparison.json) · [CI](https://github.com/harshpreeetsingh/ReplayGate/blob/main/.github/workflows/check.yml) · [Regression test](https://github.com/harshpreeetsingh/ReplayGate/blob/main/test_demo.py)
+- **[MetricDesk](https://github.com/harshpreeetsingh/MetricDesk)** — Maps a CSV question onto columns with MiniLM or BGE Small, then validates an Ollama/Qwen query plan before SQLite runs the aggregate. [MiniLM in the browser](https://github.com/harshpreeetsingh/MetricDesk/blob/main/docs/inference.js) · [BGE Small on Workers AI](https://github.com/harshpreeetsingh/MetricDesk/blob/main/edge/worker.js) · [Query validation](https://github.com/harshpreeetsingh/MetricDesk/blob/main/main.py#L161-L216) · [Benchmark](https://github.com/harshpreeetsingh/MetricDesk/blob/main/benchmark.py)
+- **[Flash](https://github.com/harshpreeetsingh/Flash)** — Indexes local `.txt` and `.md` notes with MiniLM through Ollama and ranks matches by cosine similarity.
+- **[Forge](https://github.com/harshpreeetsingh/Forge)** — Lists installed Ollama models and times generation at temperature 0 with a 128-token cap.
+- **[Phantom](https://github.com/harshpreeetsingh/Phantom)** — Runs a reviewed shell task in a disposable Alpine container with no host mounts, network or package downloads.
+- **[GitStore](https://github.com/harshpreeetsingh/Git-Store)** — Catalog of open-source apps, with desktop installs through WinGet, Homebrew or Flatpak. [Browse apps](https://harshpreeetsingh.github.io/Git-Store/app/)
+
+## Rust systems and local inference
+
+- [Hydra](https://github.com/harshpreeetsingh/Hydra) — Splits a batch of prompts across trusted Ollama workers with a shared work queue.
+- [Ghost](https://github.com/harshpreeetsingh/Ghost) — Watches a folder and hands each settled file to a local program, recording successful deliveries in SQLite.
+- [Synapse](https://github.com/harshpreeetsingh/Synapse) — Durable local mailbox for JSON messages between trusted processes, with SQLite writes and explicit acknowledgements.
+- [Relay](https://github.com/harshpreeetsingh/Relay) — One-shot encrypted file drop between two machines, capped at 16 MiB of plaintext.
+- [TimeMachine](https://github.com/harshpreeetsingh/TimeMachine) — Saves a working file into local SQLite history and restores an earlier copy after an overwrite or deletion.
+- [Pulse](https://github.com/harshpreeetsingh/Pulse) — Rolling CPU and memory trace for a 40-column terminal, sampled once a second.
+
+## Other projects
+
+- [Qwenlaude](https://github.com/harshpreeetsingh/Qwenlaude) — Notes from running Claude Code against local Qwen on a Mac through Ollama, including the failures and the launcher I kept.
+- [Fieldwork](https://github.com/harshpreeetsingh/Fieldwork) — Six debugging interviews in the browser, from label leakage to retry budgets.
+- [RowWitness](https://github.com/harshpreeetsingh/RowWitness) — Compares CSV snapshots by primary key and reports changed columns without printing row values.
+- [PRTC Alert](https://github.com/harshpreeetsingh/PRTC-Alert) — Lists reported PRTC, PUNBUS and Punjab Roadways disruptions for Punjab commuters.
 
 ## Open source
 
@@ -15,60 +42,18 @@ I build AI evaluation tools and automate release checks. I built [ThreadBrief](h
 
 [View merged pull requests](https://github.com/search?q=is%3Apr+author%3Aharshpreeetsingh+is%3Amerged+-user%3Aharshpreeetsingh&type=pullrequests)
 
-## AI engineering and automation
+## Stack
 
-<img src="assets/flat/n8n.png" width="92" alt="n8n"> <img src="assets/flat/githubactions.png" width="92" alt="Actions"> <img src="assets/flat/ollama.png" width="92" alt="Ollama"> <img src="assets/flat/qwen.png" width="92" alt="Qwen 2.5"> <img src="assets/flat/huggingface.png" width="92" alt="Transformers.js"> <img src="assets/flat/onnx.png" width="92" alt="ONNX"> <img src="assets/flat/baai.png" width="92" alt="BGE Small"> <img src="assets/flat/cloudflare.png" width="92" alt="Workers AI">
+Python, Rust, TypeScript, SQL, FastAPI, SQLite, Ollama, Qwen, MiniLM, Docker, GitHub Actions, React, Linux.
 
-- **Automated evaluation** — [GitHub Actions](https://github.com/harshpreeetsingh/ReplayGate/blob/main/.github/workflows/check.yml) tests ReplayGate’s release rule on pushes and pull requests. ReplayGate flags a regression when a previously correct answer becomes a miss, even if overall accuracy improves. [Regression test](https://github.com/harshpreeetsingh/ReplayGate/blob/main/test_demo.py)
-- **Embedding models** — MetricDesk matches words like “town” to CSV columns like “city” using [MiniLM in the browser](https://github.com/harshpreeetsingh/MetricDesk/blob/main/docs/inference.js) or [BGE Small on Cloudflare Workers AI](https://github.com/harshpreeetsingh/MetricDesk/blob/main/edge/worker.js).
-- **Structured outputs** — In MetricDesk’s Python API, I use Ollama with Qwen 2.5 to propose a query plan. The API validates the plan and builds the SQL for SQLite. [Query validation](https://github.com/harshpreeetsingh/MetricDesk/blob/main/main.py#L161-L216)
+## Contact
 
-## Selected projects
-
-**[GitStore](https://github.com/harshpreeetsingh/Git-Store)** · [Browse apps ↗](https://harshpreeetsingh.github.io/Git-Store/app/)
-
-Find open-source apps and install them through WinGet, Homebrew or Flatpak.
-
-**[ReplayGate](https://github.com/harshpreeetsingh/ReplayGate)** · [See results ↗](https://github.com/harshpreeetsingh/ReplayGate/blob/main/comparison.json)
-
-Catch regressions when prompts change. In a 30-query banking test, the larger model got seven more answers right, but p95 latency rose from 90 to 574 ms.
-
-**[MetricDesk](https://github.com/harshpreeetsingh/MetricDesk)** · [View benchmark ↗](https://github.com/harshpreeetsingh/MetricDesk/blob/main/benchmark.py)
-
-Ask a question about a CSV and inspect the calculation. The app checks the model’s query plan before SQLite runs it.
-
-### More projects
-
-- [Fieldwork](https://github.com/harshpreeetsingh/Fieldwork) — Practice six debugging interviews in your browser.
-- [RowWitness](https://github.com/harshpreeetsingh/RowWitness) — Check CSV migrations without printing sensitive row values.
-- [PRTC Alert](https://github.com/harshpreeetsingh/PRTC-Alert) — Get alerts about bus disruptions in Punjab.
-
-## Core stack
-
-<img src="assets/flat/python.png" width="92" alt="Python"> <img src="assets/flat/fastapi.png" width="92" alt="FastAPI"> <img src="assets/flat/sqlite.png" width="92" alt="SQLite"> <img src="assets/flat/mysql.png" width="92" alt="MySQL"> <img src="assets/flat/typescript.png" width="92" alt="TypeScript"> <img src="assets/flat/react.png" width="92" alt="React"> <img src="assets/flat/docker.png" width="92" alt="Docker"> <img src="assets/flat/githubactions.png" width="92" alt="Actions">
-
-## Coursework and other tools
-
-### Languages and web
-
-<img src="assets/flat/c.png" width="92" alt="C"> <img src="assets/flat/cplusplus.png" width="92" alt="C++"> <img src="assets/flat/java.png" width="92" alt="Java"> <img src="assets/flat/javascript.png" width="92" alt="JavaScript"> <img src="assets/flat/html5.png" width="92" alt="HTML5"> <img src="assets/flat/css3-shield.png" width="92" alt="CSS"> <img src="assets/flat/sass.png" width="92" alt="Sass"> <img src="assets/flat/tailwindcss.png" width="92" alt="Tailwind"> <img src="assets/flat/bootstrap.png" width="92" alt="Bootstrap"> <img src="assets/flat/nodejs.png" width="92" alt="Node.js"> <img src="assets/flat/express.png" width="92" alt="Express"> <img src="assets/flat/nextjs.png" width="92" alt="Next.js"> <img src="assets/flat/redux.png" width="92" alt="Redux"> <img src="assets/flat/wordpress.png" width="92" alt="WordPress"> <img src="assets/flat/electron.png" width="92" alt="Electron"> <img src="assets/flat/android.png" width="92" alt="Android">
-
-### Data and machine learning
-
-<img src="assets/flat/numpy.png" width="92" alt="NumPy"> <img src="assets/flat/pandas.png" width="92" alt="Pandas"> <img src="assets/flat/matplotlib.png" width="92" alt="Matplotlib"> <img src="assets/flat/scikitlearn.png" width="92" alt="scikit-learn"> <img src="assets/flat/tensorflow.png" width="92" alt="TensorFlow"> <img src="assets/flat/matlab.png" width="92" alt="MATLAB"> <img src="assets/flat/postgresql.png" width="92" alt="PostgreSQL"> <img src="assets/flat/mongodb.png" width="92" alt="MongoDB"> <img src="assets/flat/oracle.png" width="92" alt="Oracle"> <img src="assets/flat/firebase.png" width="92" alt="Firebase">
-
-### Systems and development
-
-<img src="assets/flat/linux.png" width="92" alt="Linux"> <img src="assets/flat/bash.png" width="92" alt="Bash"> <img src="assets/flat/git.png" width="92" alt="Git"> <img src="assets/flat/github.png" width="92" alt="GitHub"> <img src="assets/flat/gitlab.png" width="92" alt="GitLab"> <img src="assets/flat/postman.png" width="92" alt="Postman"> <img src="assets/flat/amazonwebservices.png" width="92" alt="AWS"> <img src="assets/flat/googlecloud.png" width="92" alt="GCP"> <img src="assets/flat/arduino.png" width="92" alt="Arduino"> <img src="assets/flat/androidstudio.png" width="92" alt="Android Studio">
-
-### Design and media
-
-<img src="assets/flat/figma.png" width="92" alt="Figma"> <img src="assets/flat/canva.png" width="92" alt="Canva"> <img src="assets/flat/aftereffects.png" width="92" alt="After Effects"> <img src="assets/flat/premierepro.png" width="92" alt="Premiere Pro">
+[Email](mailto:harshs7879@gmail.com) · [LinkedIn](https://www.linkedin.com/in/harshpreeetsingh) · [GitHub](https://github.com/harshpreeetsingh) · [Discord](https://discord.gg/yzRuSd8bgT)
 
 ## GitHub activity
 
 <img width="100%" src="assets/activity.svg" alt="311 contributions, 16 active days, 108 stars and 30 followers">
 
-<sub>Contributions and active days over the last 70 days through 01 Jan 2027 · [Devicon](https://github.com/devicons/devicon) · [Lobe Icons](https://github.com/lobehub/lobe-icons) · [Simple Icons](https://simpleicons.org/)</sub>
+<sub>Contributions and active days over the last 70 days through 01 Jan 2027</sub>
 
 ![Profile views](https://komarev.com/ghpvc/?username=harshpreeetsingh&label=Profile%20views&color=1f6feb&style=flat)
