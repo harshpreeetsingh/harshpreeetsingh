@@ -6,6 +6,15 @@
 
 I build AI evaluation tools and automate release checks. I built [ThreadBrief](https://github.com/harshpreeetsingh/ThreadBrief) with n8n to sort GitHub notifications into review requests, mentions and CI alerts. I’m based in Punjab, India, and study computer science at Thapar Institute of Engineering and Technology (B.E. 2026).
 
+## Open source
+
+- **[Flask-Babel #254](https://github.com/python-babel/flask-babel/pull/254)** — Fixed formatting of lazy translations and tested the same object in English and German request contexts.
+- **Verity** — [Preserved pasted text](https://github.com/Wareeday/Verity-LLM-Verification/pull/24) when users exceeded a limit and [stopped blank questions](https://github.com/Wareeday/Verity-LLM-Verification/pull/25) before model generation.
+- **Veyra** — [Added a regression test](https://github.com/moitrasayan007/veyra/pull/5) for missing VS Code highlighting across builtins and [documented bias broadcasting](https://github.com/moitrasayan007/veyra/pull/6).
+- **R-universe** — [Accepted answer on a dependency build error](https://github.com/r-universe-org/help/discussions/774#discussioncomment-20690737).
+
+[View merged pull requests](https://github.com/search?q=is%3Apr+author%3Aharshpreeetsingh+is%3Amerged+-user%3Aharshpreeetsingh&type=pullrequests)
+
 ## AI engineering and automation
 
 <img src="assets/flat/n8n.png" width="92" alt="n8n"> <img src="assets/flat/githubactions.png" width="92" alt="Actions"> <img src="assets/flat/ollama.png" width="92" alt="Ollama"> <img src="assets/flat/qwen.png" width="92" alt="Qwen 2.5"> <img src="assets/flat/huggingface.png" width="92" alt="Transformers.js"> <img src="assets/flat/onnx.png" width="92" alt="ONNX"> <img src="assets/flat/baai.png" width="92" alt="BGE Small"> <img src="assets/flat/cloudflare.png" width="92" alt="Workers AI">
@@ -33,11 +42,6 @@ Ask a question about a CSV and inspect the calculation. The app checks the model
 - [Fieldwork](https://github.com/harshpreeetsingh/Fieldwork) — Practice six debugging interviews in your browser.
 - [RowWitness](https://github.com/harshpreeetsingh/RowWitness) — Check CSV migrations without printing sensitive row values.
 - [PRTC Alert](https://github.com/harshpreeetsingh/PRTC-Alert) — Get alerts about bus disruptions in Punjab.
-
-## Merged contributions
-
-- **[Flask-Babel #254](https://github.com/python-babel/flask-babel/pull/254)** — Fixed formatting of lazy translations and tested the same object in English and German request contexts.
-- **Verity** — [Preserved pasted text](https://github.com/Wareeday/Verity-LLM-Verification/pull/24) when users exceeded a limit and [stopped blank questions](https://github.com/Wareeday/Verity-LLM-Verification/pull/25) before model generation.
 
 ## Core stack
 
