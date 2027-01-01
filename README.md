@@ -25,13 +25,13 @@ I build AI evaluation tools and automate release checks. I built [ThreadBrief](h
 
 ## Selected projects
 
-**[GitStore](https://github.com/harshpreeetsingh/Git-Store)** · [Browse apps ↗](https://harshpreeetsingh.github.io/Git-Store/app/)
-
-Find open-source apps and install them through WinGet, Homebrew or Flatpak.
-
 **[ReplayGate](https://github.com/harshpreeetsingh/ReplayGate)** · [See results ↗](https://github.com/harshpreeetsingh/ReplayGate/blob/main/comparison.json)
 
 Catch regressions when prompts change. In a 30-query banking test, the larger model got seven more answers right, but p95 latency rose from 90 to 574 ms.
+
+**[Thapar Citebook](https://github.com/harshpreeetsingh/thapar-citebook)**
+
+Ask a question about a university rule and check the source document, section and page. The assistant flags questions the documents cannot answer.
 
 **[MetricDesk](https://github.com/harshpreeetsingh/MetricDesk)** · [View benchmark ↗](https://github.com/harshpreeetsingh/MetricDesk/blob/main/benchmark.py)
 
@@ -39,9 +39,9 @@ Ask a question about a CSV and inspect the calculation. The app checks the model
 
 ### More projects
 
+- [GitStore](https://github.com/harshpreeetsingh/Git-Store) — Find open-source desktop apps and install them with a package manager.
+- [RowWitness](https://github.com/harshpreeetsingh/RowWitness) — Compare CSV migrations by primary key without printing sensitive row values.
 - [Fieldwork](https://github.com/harshpreeetsingh/Fieldwork) — Practice six debugging interviews in your browser.
-- [RowWitness](https://github.com/harshpreeetsingh/RowWitness) — Check CSV migrations without printing sensitive row values.
-- [PRTC Alert](https://github.com/harshpreeetsingh/PRTC-Alert) — Get alerts about bus disruptions in Punjab.
 
 ## Core stack
 
