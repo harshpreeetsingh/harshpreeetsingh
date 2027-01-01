@@ -69,6 +69,6 @@ Ask a question about a CSV and inspect the calculation. The app checks the model
 
 <img width="100%" src="assets/activity.svg" alt="348 contributions, 16 active days, 108 stars and 30 followers">
 
-<sub>Contributions and active days over the last 70 days through 01 Jan 2027 · [Devicon](https://github.com/devicons/devicon) · [Lobe Icons](https://github.com/lobehub/lobe-icons) · [Simple Icons](https://simpleicons.org/)</sub>
+<sub>Contributions and active days over the last 70 days through 02 Jan 2027 · [Devicon](https://github.com/devicons/devicon) · [Lobe Icons](https://github.com/lobehub/lobe-icons) · [Simple Icons](https://simpleicons.org/)</sub>
 
 ![Profile views](https://komarev.com/ghpvc/?username=harshpreeetsingh&label=Profile%20views&color=1f6feb&style=flat)
